@@ -38,3 +38,8 @@ An old-time almanac screen for [TRMNL](https://trmnl.com) e-ink displays: days t
 
 ## License
 MIT
+
+## Crop schedule
+The planting list lives in `src/shared.liquid` (the `ev` JSON): about 100 entries across 52 crops. Each entry is `n` name, `a` action (`s` start indoors, `t` transplant, `d` direct sow, `o` plan), `w` weeks from your frost date (negative = before), optional `dp` depth in inches, `sm` minimum soil temperature in F, and `f` (1 = counted from first fall frost instead of last spring frost). To add a crop, add one object to the list.
+
+Timing follows general extension guidance (hardy crops 4-6 weeks before last frost, semi-hardy 2-4, tender crops 2+ weeks after; fall crops counted back from first frost). Depths and soil temperatures are typical values. Treat all of it as guidance and check your local extension service.
