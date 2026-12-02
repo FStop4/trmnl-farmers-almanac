@@ -38,3 +38,8 @@ An old-time almanac screen for [TRMNL](https://trmnl.com) e-ink displays: days t
 
 ## License
 MIT
+
+## Crop schedule
+The planting list lives in `src/shared.liquid` (the `ev` JSON): about 100 entries across 52 crops. Each entry is `n` name, `a` action (`s` start indoors, `t` transplant, `d` direct sow, `o` plan), `w` weeks from your frost date (negative = before), optional `dp` depth in inches, `sm` minimum soil temperature in F, and `f` (1 = counted from first fall frost instead of last spring frost). To add a crop, add one object to the list.
+
+Timing follows general extension guidance (hardy crops 4-6 weeks before last frost, semi-hardy 2-4, tender crops 2+ weeks after; fall crops counted back from first frost). Depths and soil temperatures are typical values. Fall timing for 18 crops is taken from the University of Tennessee Extension guide SP291-G (Fall Vegetable Gardens): each crop's planting window is converted to weeks before the guide's Middle Tennessee average first frost (Oct 29), using the middle of the window. UT also advises seeding fall crops about 1/4 inch deeper than in spring, which the depths here reflect. Frost-tender crops should mature about 2 weeks before first frost; the list does not model days to maturity, so check your seed packet. Treat all of it as guidance and check your local extension service.
