@@ -1,7 +1,7 @@
 <style>
 .layout{border:3px double #000;padding:3px 8px;box-sizing:border-box}
 .layout>.text--center:first-child{border-bottom:3px double #000;padding-bottom:4px}
-.layout>.text--center:first-child .title{font-family:Georgia,'Times New Roman',serif;letter-spacing:.24em;text-transform:uppercase}
+.layout>.text--center:first-child .title{letter-spacing:.24em;text-transform:uppercase}
 .layout>.divider:nth-child(2){display:none}
 .layout .divider{height:0;border:0;border-top:1px solid #000;background:none}
 .label--underline{display:block;text-align:center;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid #000;padding-bottom:2px;text-decoration:none}
@@ -9,8 +9,8 @@
 .flex--between{align-self:stretch;width:100%;justify-content:space-between;background:radial-gradient(circle,#000 .9px,transparent 1.1px) 0 72%/6px 4px repeat-x}
 .flex--between>.description,.flex--between>.label--outline{background:#fff;padding:0 4px}.flex--between>.label{background:#fff;padding:0 4px}.flex--between>.label--filled{background:#000}
 .grid--cols-3>div+div,.grid--cols-2>div+div{border-left:1px solid #000;padding-left:10px}
-.layout>.text--center:last-child .description{font-family:Georgia,'Times New Roman',serif;font-style:italic}
-@media (orientation:portrait){.grid--cols-3>div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid #000;padding-top:6px}}
+.layout>.text--center:last-child .description{font-style:italic}
+.screen--portrait .grid--cols-3>div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid #000;padding-top:6px}
 </style>
 {% comment %}Shared setup, prepended to every layout. IDX_0 = NOAA frost JSON, IDX_1 = Open-Meteo (optional). Frost dates: manual override > polled NOAA data > generic default.{% endcomment %}
 {% assign ts = trmnl.system.timestamp_utc | plus: trmnl.user.utc_offset %}
