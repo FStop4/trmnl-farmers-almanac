@@ -1,5 +1,5 @@
 ---
-strategy: webhook
+strategy: polling
 no_screen_padding: 'no'
 dark_mode: 'no'
 static_data: ''
@@ -7,28 +7,28 @@ polling_verb: get
 framework_version: 3.4.7
 serverless_language: ''
 refresh_interval_floor: '1440'
-polling_url: "https://fstop4.github.io/trmnl-farmers-almanac/frost/{{ zip }}.json\r\nhttps://api.open-meteo.com/v1/forecast?latitude={{ latitude }}&longitude={{ longitude }}&daily=temperature_2m_min,sunrise,sunset&hourly=soil_temperature_6cm&forecast_hours=1&forecast_days=2&temperature_unit=fahrenheit&timezone=auto"
+polling_url: "https://fstop4.github.io/trmnl-farmers-almanac/frost/{{ zip }}.json\r\nhttps://api.open-meteo.com/v1/forecast?latitude={{ lat_lon | split: ',' | first }}&longitude={{ lat_lon | split: ',' | last }}&daily=temperature_2m_min,sunrise,sunset&hourly=soil_temperature_6cm&forecast_hours=1&forecast_days=2&temperature_unit=fahrenheit&timezone=auto"
 polling_headers: ''
 polling_body: ''
 id: 550191
 oauth_enabled: 'false'
 oauth_pkce_enabled: 'no'
 custom_fields:
+- keyname: author_bio
+  name: About This Plugin
+  field_type: author_bio
+  description: Frost dates, moon-sign planting days and what to plant now for your garden. Frost dates are NOAA averages for your ZIP; moon planting is tradition, not science.
+  github_url: https://github.com/fstop4/trmnl-farmers-almanac
 - keyname: zip
   field_type: string
   name: ZIP code
   description: US ZIP code used to look up average frost dates.
   default: '65101'
-- keyname: latitude
-  field_type: string
-  name: Latitude
-  description: Decimal degrees, used for tonight's low, soil temperature and sunrise/sunset.
-  default: '38.58'
-- keyname: longitude
-  field_type: string
-  name: Longitude
-  description: Decimal degrees (negative in the US).
-  default: "-92.17"
+- keyname: lat_lon
+  field_type: lat_lon
+  name: Location
+  description: Search for a city or postal code, or enter latitude,longitude. Used for tonight's low, soil temperature and sunrise/sunset.
+  default: 38.58,-92.17
 - keyname: region_label
   field_type: string
   name: Location label (optional)
