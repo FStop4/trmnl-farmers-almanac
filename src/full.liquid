@@ -28,7 +28,7 @@
 {% unless r_cut == 'A' %}<div class='flex flex--row flex--between flex--center-y gap--small'><span class='description description--base lg:description--large'>Prune &amp; cut</span>{% if r_cut == 'F' %}<span class='label label--small lg:label--base label--filled'>Best</span>{% else %}<span class='label label--small lg:label--base label--outline'>Fair</span>{% endif %}</div>{% endunless %}
 <div class='grow'></div>
 <span class='description description--base text--center'>Next full moon about {{ nf_s | date: '%b %-d' }}<br>Next new moon about {{ nw_s | date: '%b %-d' }}</span>
-<span class='label label--small label--gray text--center'>Traditional moon lore, not science</span>
+<span class='label label--small text--center'>Traditional moon lore, not science</span>
 </div>
 <div class='flex flex--col gap--small portrait:col--span-2'>
 <span class='label label--underline label--small lg:label--base'>Plant Now</span>
@@ -42,6 +42,6 @@
 </div>
 </div>
 <div class='divider'></div>
-<div class='flex flex--col flex--center-x gap--none text--center'><span class='label label--small label--gray'>Old World Wisdom</span><span class='description description--base lg:description--large'>&ldquo;{{ proverb }}&rdquo;</span></div>
+<div class='flex flex--col flex--center-x gap--none text--center'><span class='label label--small'>Old World Wisdom</span><span class='description description--base lg:description--large'>&ldquo;{{ proverb }}&rdquo;</span></div>
 </div>
 <div class='title_bar'><span class='title'>Garden Almanac</span><span class='instance'>{{ place }} &middot; {{ ts | date: '%b %-d' }}</span></div>
