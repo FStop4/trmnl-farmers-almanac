@@ -3,7 +3,7 @@
 <div class='grid grid--cols-3 gap--medium grow'>
 <div class='flex flex--col flex--center-x gap--xsmall text--center'>
 <span class='label label--underline label--small lg:label--base'>Frost Reckoning</span>
-<span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--mega'>{{ hero_n }}</span>
+<span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--xxlarge'>{{ hero_n }}</span>
 <span class='description description--base lg:description--large'>days to {{ hero_label | downcase }} &middot; <b>{{ hero_date }}</b></span>
 {% if frost_alert != '' %}<span class='label label--filled label--small lg:label--base self--center'>{{ frost_alert }}</span>{% else %}<span class='label label--outline label--small lg:label--base self--center'>{{ frost_state }}</span>{% endif %}
 </div>

@@ -3,7 +3,7 @@
 <div class='flex flex--col flex--center-x gap--none text--center'><span class='title title--base lg:title--large lg:portrait:title--xlarge'>GARDEN ALMANAC</span></div>
 <div class='divider'></div>
 <div class='grid grid--cols-2 gap--small'>
-<div class='flex flex--col flex--center-x gap--none text--center'><span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--mega'>{{ hero_n }}</span><span class='description description--base lg:description--large'>days to {{ hero_label | downcase }}<br><b>{{ hero_date }}</b></span></div>
+<div class='flex flex--col flex--center-x gap--none text--center'><span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--xxlarge'>{{ hero_n }}</span><span class='description description--base lg:description--large'>days to {{ hero_label | downcase }}<br><b>{{ hero_date }}</b></span></div>
 <div class='flex flex--col flex--center-x gap--small text--center'>
 {% if frost_alert != '' %}<span class='label label--filled label--small lg:label--base self--center'>{{ frost_alert }}</span>{% else %}<span class='label label--outline label--small lg:label--base self--center'>{{ frost_state }}</span>{% endif %}
 {% if wx_line != '' %}<span class='description description--base'>{{ wx_line }}</span>{% endif %}

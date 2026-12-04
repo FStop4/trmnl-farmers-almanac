@@ -3,7 +3,7 @@
 <div class='flex flex--col flex--center-x gap--none text--center'><span class='title title--base lg:title--large lg:portrait:title--xlarge'>ALMANAC</span></div>
 <div class='divider'></div>
 <div class='grid grid--cols-2 gap--small grow'>
-<div class='flex flex--col flex--center-x gap--none text--center'><span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--mega'>{{ hero_n }}</span><span class='description description--base lg:description--large'>days to {{ hero_label | downcase }}<br>{{ hero_date }}</span></div>
+<div class='flex flex--col flex--center-x gap--none text--center'><span class='value value--xxlarge lg:value--xxxlarge lg:portrait:value--xxlarge'>{{ hero_n }}</span><span class='description description--base lg:description--large'>days to {{ hero_label | downcase }}<br>{{ hero_date }}</span></div>
 <div class='flex flex--col gap--xsmall'>
 {% if frost_alert != '' %}<span class='label label--filled label--small lg:label--base self--center'>{{ frost_alert }}</span>{% else %}<span class='label label--outline label--small lg:label--base self--center'>{{ frost_state }}</span>{% endif %}
 <div class='flex flex--row flex--center-y gap--small'>{{ moon_svg2 }}<div class='flex flex--col gap--none'><span class='title title--small lg:title--base'>{{ msign }}</span>{% unless r_root == 'A' %}<span class='description description--base'>Root: {% if r_root == 'F' %}Best{% else %}Fair{% endif %}</span>{% endunless %}</div></div>
